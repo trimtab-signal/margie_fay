@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# E2E screenshots and test artifacts (may contain user/child data)
+tests/e2e/debug/*.png
+playwright-report/**/*.png
+test-results/**/*.png
+child_dashboard_not_loaded.png
+willow_*.png
+command_center_*.png
